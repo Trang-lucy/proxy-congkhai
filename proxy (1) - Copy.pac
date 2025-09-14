@@ -1,0 +1,37 @@
+
+function FindProxyForURL(url, host) {
+    var proxies = [
+        "PROXY 151.244.105.133:2100; USERNAME=wth386; PASSWORD=rdowiyep",
+        "PROXY 151.244.105.134:2100; USERNAME=wth387; PASSWORD=zdbplkfv",
+        "PROXY 151.244.105.135:2100; USERNAME=wth388; PASSWORD=nzspaira",
+        "PROXY 151.244.105.136:2100; USERNAME=wth389; PASSWORD=kcwhjngf",
+        "PROXY 151.244.105.137:2100; USERNAME=wth390; PASSWORD=gopszaxx",
+        "PROXY 151.244.105.138:2100; USERNAME=wth391; PASSWORD=citlkrof",
+        "PROXY 151.244.105.139:2100; USERNAME=wth392; PASSWORD=tscrjxvf",
+        "PROXY 151.244.105.140:2100; USERNAME=wth393; PASSWORD=hsdnppbu",
+        "PROXY 151.244.105.141:2100; USERNAME=wth394; PASSWORD=ozfznbfa",
+        "PROXY 151.244.105.142:2100; USERNAME=wth395; PASSWORD=awlrjtom",
+        "PROXY 151.244.105.143:2100; USERNAME=wth396; PASSWORD=zsbavoyj",
+        "PROXY 151.244.105.144:2100; USERNAME=wth397; PASSWORD=cbfsepng",
+        "PROXY 151.244.105.145:2100; USERNAME=wth398; PASSWORD=spqogtpn",
+        "PROXY 151.244.105.146:2100; USERNAME=wth399; PASSWORD=csydgpaa",
+        "PROXY 151.244.105.147:2100; USERNAME=wth400; PASSWORD=ejjvhosf",
+        "PROXY 151.244.105.148:2100; USERNAME=wth401; PASSWORD=bssmdhsx",
+        "PROXY 151.244.105.149:2100; USERNAME=wth402; PASSWORD=clbiwuql",
+        "PROXY 151.244.105.150:2100; USERNAME=wth403; PASSWORD=eeqdxdaw",
+        "PROXY 151.244.105.151:2100; USERNAME=wth404; PASSWORD=zqvstxya",
+        "PROXY 151.244.105.152:2100; USERNAME=wth405; PASSWORD=cuaxagua",
+        "PROXY 151.244.105.153:2100; USERNAME=wth406; PASSWORD=rcpnhdrt",
+        "PROXY 151.244.105.154:2100; USERNAME=wth407; PASSWORD=wfhsjoge",
+        "PROXY 151.244.105.155:2100; USERNAME=wth408; PASSWORD=dqfykrxe",
+        "PROXY 151.244.105.156:2100; USERNAME=wth409; PASSWORD=glsctyxa",
+        "PROXY 151.244.105.157:2100; USERNAME=wth410; PASSWORD=cbacipcc",
+        "PROXY 151.244.105.158:2100; USERNAME=wth411; PASSWORD=jxvcvqnr",
+        "PROXY 151.244.105.159:2100; USERNAME=wth412; PASSWORD=exdcfodi",
+        "PROXY 151.244.105.160:2100; USERNAME=wth413; PASSWORD=invfschb",
+        "PROXY 151.244.105.161:2100; USERNAME=wth414; PASSWORD=cpouhlll",
+        "PROXY 151.244.105.162:2100; USERNAME=wth415; PASSWORD=fdfgnylg"
+    ];
+    var index = Math.floor(Math.random() * proxies.length);
+    return proxies[index];
+}
